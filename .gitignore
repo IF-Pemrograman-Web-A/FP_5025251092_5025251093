@@ -155,3 +155,12 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Environment variables (kredensial rahasia)
+.env
+*.env
+!.env.example
+
+# File upload percobaan (pertahankan foldernya saja)
+backend/uploads/*
+!backend/uploads/.gitkeep
